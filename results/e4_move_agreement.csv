@@ -1,0 +1,7 @@
+depth,positions,same_move,agreement_pct,forced_loss_moves
+1,60,42,70.0,5
+2,60,45,75.0,2
+3,60,50,83.3,3
+4,60,50,83.3,0
+5,60,53,88.3,1
+6,60,53,88.3,0

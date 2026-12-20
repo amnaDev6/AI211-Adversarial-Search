@@ -1,0 +1,10 @@
+game,agent,opponent,first move,games,agent wins,draws,agent losses
+TicTacToe,AB(full),Random,agent first,40,39,1,0
+TicTacToe,AB(full),Random,random first,40,33,7,0
+TicTacToe,AB(full),AB(full),-,1,0,1,0
+Connect4,AB(d1),Random,alternating,40,40,0,0
+Connect4,AB(d2),Random,alternating,40,40,0,0
+Connect4,AB(d4),Random,alternating,40,40,0,0
+Connect4,AB(d2),AB(d1),alternating,40,33,2,5
+Connect4,AB(d4),AB(d2),alternating,40,22,3,15
+Connect4,AB(d6),AB(d4),alternating,40,18,9,13

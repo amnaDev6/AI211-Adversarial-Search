@@ -1,0 +1,9 @@
+positions,algorithm,value,move,nodes,time_s
+empty board,Minimax,0,0,549946,0.818
+empty board,AB (no order),0,0,18297,0.031
+empty board,AB + centre order,0,4,7275,0.014
+empty board,AB + eval order,0,4,1993,0.012
+50 random pos. (mean),Minimax,-,-,11274,0.0164
+50 random pos. (mean),AB (no order),-,-,841,0.0014
+50 random pos. (mean),AB + centre order,-,-,530,0.0010
+50 random pos. (mean),AB + eval order,-,-,178,0.0010
