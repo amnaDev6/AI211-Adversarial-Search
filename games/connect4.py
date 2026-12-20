@@ -3,8 +3,8 @@ from .base import Game, MAX_PLAYER, MIN_PLAYER
 ROWS, COLS = 6, 7
 WIN_SCORE = 1_000_000  # utility of a win; larger than any heuristic value
 
-# Static ordering: centre column first, then outwards.  Centre columns take
-# part in more 4-in-a-row windows, so they are usually the best moves.
+# Static ordering: centre column first, then outwards. 
+#  Centre columns take part in more 4-in-a-row windows, so they are usually the best moves.
 CENTER_ORDER = [3, 2, 4, 1, 5, 0, 6]
 
 SYMBOLS = {MAX_PLAYER: "X", MIN_PLAYER: "O", 0: "."}
